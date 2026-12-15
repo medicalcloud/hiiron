@@ -1,8 +1,8 @@
 # 脾胃論 原文・現代語訳
 
-金の李杲（東垣、1180〜1251）の『脾胃論』三巻の原文を、論と方ごとの小さな単位に分け、資料間の異同（校異）・校訂、日本語訳、解説を付けて、人にも機械にも読みやすい形にしたもの。
+金の李杲（東垣、1180〜1251）の『脾胃論』三巻の原文を、論と方ごとの小さな単位に分け、資料間の異同（校異）・校訂、日本語訳、解説、英訳を付けて、人にも機械にも読みやすい形にしたもの。
 
-全105単位について、句読点を付けた原文、校異・校訂・注釈、日本語訳（原文の訳と解説）がそろっている。英訳はない。
+全105単位について、句読点を付けた原文、校異・校訂・注釈、日本語訳（原文の訳と解説）、英訳（日本語訳と同じ内容の英語版）がそろっている。
 
 ## 構成
 
@@ -11,6 +11,7 @@ NN_巻/
   index.md      単位の一覧
   NNN.md        原文（句読点つき）＋校異・校訂・注釈
   NNN.ja.md     日本語訳：原文の訳・解説
+  NNN.en.md     英訳：同じ内容の英語版
 images/         図
 ```
 
@@ -29,7 +30,7 @@ images/         図
 | title | 単位の題（底本の見出し） |
 | punctuated | 原文に句読点を付けたか |
 
-訳のファイル（`.ja.md`）の頭には `unit` `lang` `source`（対応する原文のファイル）を付け、方の単位には `formulas`（方の名）を付けている。
+訳のファイル（`.ja.md` `.en.md`）の頭には `unit` `lang` `source`（対応する原文のファイル）を付け、方の単位には `formulas`（方の名）を付けている。
 
 ### 訳と解説の書き方
 
@@ -39,6 +40,7 @@ images/         図
 - 文意の取りにくいところは、そのことを解説に書き、訳は字に沿った。推測で埋めていない。
 - 引用の出典（『素問』『霊枢』の篇名など）で確かめきれないものは「と見られる」と書いた。
 - 訳語と表記は、傷寒論・金匱要略などと同じ方針である。
+- 英訳は日本語訳と同じ単位・同じ段落で、原文から訳し、日本語訳で意味を確かめた。解説・他の古典との関係も英訳した。術語・方剤・生薬の英語は、原則としてこのプロジェクトの用語集に合わせた（方剤・生薬は各単位の初出に「ピンイン（読み; 英名）」）。同じ李杲の『内外傷弁惑論』・『蘭室秘蔵』と同じ文の所は、その英訳と言い回しをそろえた。英訳は2回のチェック（型の一斉点検、独立の訳・他の古典の英訳との照合）を経ている。
 
 ## 他の古典との関係
 
@@ -86,4 +88,4 @@ images/         図
 
 ## English summary
 
-Structured edition of the *Piwei lun* (*Treatise on the Spleen and Stomach*) by Li Gao (Dongyuan, 1180–1251), based on the Ming Renshoutang edition of 1583 as transcribed by Zhongyi jicheng, with punctuation, textual notes collated against the Siku quanshu edition, Wikisource and Daizhige, and Japanese translations and notes. No English translation is included. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The figure is from the *Dongyuan shishu* held by Kyoto University Library and is used under the library's terms. The translations were produced with an LLM and may contain errors; they are not medical advice.
+Structured edition of the *Piwei lun* (*Treatise on the Spleen and Stomach*) by Li Gao (Dongyuan, 1180–1251), based on the Ming Renshoutang edition of 1583 as transcribed by Zhongyi jicheng, with punctuation, textual notes collated against the Siku quanshu edition, Wikisource and Daizhige, and Japanese and English translations and notes. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The figure is from the *Dongyuan shishu* held by Kyoto University Library and is used under the library's terms. The translations were produced with an LLM and may contain errors; they are not medical advice.
